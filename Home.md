@@ -1,4 +1,4 @@
-![](http://alycesrestaurant.com//lbpe/files/lbpehomebanner.png)
+![](http://alycesrestaurant.com//lbpe/files/torchani.gif)![](http://alycesrestaurant.com//lbpe/files/lbpehomebanner.png)
 
 This is a dynamic collection of technical articles for Liberty BASIC programmers. It was founded by the publishing team from The Liberty BASIC Newsletter as a new format and continuation of that publication.
 

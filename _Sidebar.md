@@ -1,15 +1,15 @@
-# Welcome
+### Welcome
 How to...
 FAQ
 History
-# Language Reference
+### Language Reference
 Logic
 Control
 Graphics
-# Articles
+### Articles
 How to write a program
 How to comment code like a pro
-# Code Examples
+### Code Examples
 Hide cursor
 Alternative cursor
 Pause function

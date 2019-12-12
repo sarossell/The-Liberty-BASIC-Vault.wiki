@@ -2,7 +2,7 @@
 
 This is a dynamic collection of technical articles for Liberty BASIC programmers. It was founded by the publishing team from The [Liberty BASIC Newsletter](http://libertybasicuniversity.com/lbnews/) as a new format and continuation of that publication.
 
-Learn more about using this site, how to submit articles and much more [HERE].
+Learn more about using this site, how to submit articles and much more [[HERE](https://github.com/sarossell/hello-world/wiki/How-to-Submit-Articles)].
 Please consider submitting an article to help us improve this great resource!
 
 Click [HERE] to submit articles.

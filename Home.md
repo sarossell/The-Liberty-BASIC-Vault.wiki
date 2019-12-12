@@ -1,6 +1,6 @@
 ![](http://alycesrestaurant.com//lbpe/files/torchani.gif)![](http://alycesrestaurant.com//lbpe/files/lbpehomebanner.png)
 
-This is a dynamic collection of technical articles for Liberty BASIC programmers. It was founded by the publishing team from The Liberty BASIC Newsletter as a new format and continuation of that publication.
+This is a dynamic collection of technical articles for Liberty BASIC programmers. It was founded by the publishing team from The [Liberty BASIC Newsletter](http://libertybasicuniversity.com/lbnews/) as a new format and continuation of that publication.
 
 Learn more about using this site, how to submit articles and much more HERE.
 Please consider submitting an article to help us improve this great resource!

@@ -1,4 +1,4 @@
-### [Home](Home)
+### [Welcome](Welcome)
 * [[Best Places to Start|Best Places to Start]]
 * [A Brief History](A Brief History of Liberty BASIC)
 * [FAQ](FAQ)

@@ -1,15 +1,16 @@
-### [Welcome]
-How to...
-FAQ
-History
+### [Welcome](Welcome)
+* Best Places to Start
+* [A Brief History](A Brief History)
+* FAQ
 ### Language Reference
-Logic
-Control
-Graphics
+* Logic
+* Control
+* Graphics
 ### Articles
-How to write a program
-How to comment code like a pro
+* How to write a program
+* How to comment code like a pro
+* Looking like a pro
 ### Code Examples
-Hide cursor
-Alternative cursor
-Pause function
+* Hide cursor
+* Alternative cursor
+* Pause function

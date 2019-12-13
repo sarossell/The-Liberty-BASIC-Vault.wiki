@@ -1,7 +1,7 @@
 ### [Welcome](Welcome)
-* Best Places to Start
-* [A Brief History](A Brief History of Liberty BASIC)
-* FAQ
+* [Best Places to Start](Best_Places_to_Start)
+* [A Brief History of Liberty BASIC](A_Brief_History_of_Liberty_BASIC)
+* [FAQ](FAQ)
 ### Language Reference
 * Logic
 * Control

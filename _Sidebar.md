@@ -1,6 +1,6 @@
 ### [Welcome](Welcome)
 * [[Best Places to Start|Best Places to Start]]
-* [A Brief History](A_Brief_History_of_Liberty_BASIC)
+* [A Brief History](A Brief History of Liberty BASIC)
 * [FAQ](FAQ)
 ### Language Reference
 * Logic

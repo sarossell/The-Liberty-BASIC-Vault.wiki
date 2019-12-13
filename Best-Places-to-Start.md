@@ -6,7 +6,7 @@ Code Examples
 
 Support Software
 
-- [[http://lbbuilder.sourceforge.net/index.html|LB Builder]]
+- [[LB Builder|http://lbbuilder.sourceforge.net/index.html]]
 
 Books
 

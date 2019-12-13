@@ -1,4 +1,4 @@
-### Welcome
+### [Welcome]
 How to...
 FAQ
 History

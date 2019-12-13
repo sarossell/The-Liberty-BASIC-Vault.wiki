@@ -1,4 +1,4 @@
-## Welcome to the The-Liberty-BASIC-Vault wiki!
+## Welcome to the The Liberty BASIC Vault wiki!
 
 Liberty BASIC (LB) is a commercial programming language and Integrated Development Environment (IDE) created and maintained by Carl Gundel of Shoptalk Systems. It was first released in 1992 and has progressed and evolved to it's current version at a thoughtful and mature pace ever since. The most recent update, version 4.5.1, was released June 2018.
 

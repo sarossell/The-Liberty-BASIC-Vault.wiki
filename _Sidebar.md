@@ -1,6 +1,6 @@
 ### [Welcome](Welcome)
 * Best Places to Start
-* [A Brief History](A Brief History)
+* [A Brief History](A Brief History of Liberty BASIC)
 * FAQ
 ### Language Reference
 * Logic

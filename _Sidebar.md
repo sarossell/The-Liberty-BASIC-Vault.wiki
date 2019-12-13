@@ -1,5 +1,5 @@
 ### [Welcome](Welcome)
-* [Best Places to Start](Best%20%Places%20%to%20%Start)
+* [[Best Places to Start|Best Places to Start]]
 * [A Brief History](A_Brief_History_of_Liberty_BASIC)
 * [FAQ](FAQ)
 ### Language Reference

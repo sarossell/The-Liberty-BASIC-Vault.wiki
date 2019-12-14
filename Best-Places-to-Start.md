@@ -1,6 +1,11 @@
-Shoptalk Systems have designed three separate products based on the BASIC programming language; [[Liberty BASIC|http://www.libertybasic.com]], [[Just BASIC|https://www.justbasic.com/index.html]] and [[Run BASIC|http://runbasic.com/]]. All three use the same language syntax with some imposed differences and limitations based on each the purpose of each product.
+Shoptalk Systems have designed three separate products based on the BASIC programming language; [[Liberty BASIC|http://www.libertybasic.com]], [[Just BASIC|https://www.justbasic.com/index.html]] and [[Run BASIC|http://runbasic.com/]]. All three use the same language syntax with some imposed differences and limitations based on the purpose of each product.
 
-Liberty BASIC (and it's Pro version) is the flagship product with the most commands and functionality. It can be downloaded for free and used to it's fullest but does require paid registration to disable a registration nag dialog. Just BASIC has a intentionally slightly reduced command set but is freeware. Run BASIC is a paid product that is a self-contained web server which is programmable in BASIC.
+Liberty BASIC (and it's Pro version) is the flagship product with the most commands and functionality. It can be downloaded for free and used to it's fullest but does require paid registration to disable a registration nag dialog.
+
+Just BASIC has an intentionally slightly reduced command set but is freeware.
+
+Run BASIC is a paid product that is a self-contained web server is programmable in BASIC.
+
 
 Language Reference
 

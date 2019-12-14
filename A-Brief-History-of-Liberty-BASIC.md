@@ -40,16 +40,46 @@
 * Liberty BASIC v3.02 released.
 
 #### May 26, 2003
-*Liberty BASIC v3.03 released.
+* Liberty BASIC v3.03 released.
 
 #### November 22, 2003
 * Liberty BASIC v4.0 released
 
 #### Dec 27, 2003
-* Wiley published Beginning Programming for Dummies by Wallace Wang which includes Liberty BASIC v4.0.
+* Wiley published [[Beginning Programming for Dummies|https://www.amazon.com/Beginning-Programming-Dummies-Wallace-Wang/dp/0470088702]] by Wallace Wang which includes Liberty BASIC v4.0.
 
+#### May 15, 2004
+* Carl Gundel interviewed on Tech Watch Radio.
 
+#### September 19, 2004
+* Liberty BASIC v4.01 released.
 
+#### June 6, 2005
+* Liberty BASIC v4.02 released.
 
+#### Jan 2, 2006
+* Liberty BASIC v4.03 released.
 
+#### January 2, 2006
+* [[Liberty BASIC Assist|http://www.libertybasic.com/assist.html]] released.
 
+#### January 28, 2007
+* [[Run BASIC|http://www.runbasic.com/]] released.
+
+#### Dec 7, 2009
+Carl Gundel published [[Beginning Programming with Liberty BASIC|http://www.lulu.com/shop/carl-gundel/beginning-programming-with-liberty-basic/paperback/product-6272251.html]].
+
+#### July 31, 2010
+* Liberty BASIC v4.04 released.
+
+#### August 7, 2010
+* [[Liberty BASIC Pro|http://www.libertybasic.com/lbpro.html]] released.
+
+#### August 11, 2015
+* Liberty BASIC v4.5.0 released.
+
+#### May 31, 2017
+* Liberty BASIC v4.5.1 released.
+
+#### June 14, 2018
+* Liberty BASIC Pro v4.5.1 released

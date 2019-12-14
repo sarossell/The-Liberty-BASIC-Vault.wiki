@@ -3,6 +3,7 @@
 
 #### April 1998
 * The Liberty Basic Newsletter started.
+
 <ul type="circle">
   <li>Yahoo! Group: lbnews · Liberty Basic News & Discussion Group added, July 1, 1998.</li>
   <li>* e-Mailed Newsletter Ended, September 2003.</li>  

@@ -1,16 +1,20 @@
 Language Reference
 
--[[Liberty BASIC v4.0 Help Document|http://www.libertybasicuniversity.com/lb4help/]]
+- [[Liberty BASIC v4.0 Help Document|http://www.libertybasicuniversity.com/lb4help/]]
 
 Support Forums
 
 - [[Liberty BASIC Community Forum|http://libertybasiccom.proboards.com/]]
 - [[Discord: #LB5-Chat|https://discordapp.com/channels/624008729737560066/624009090972123136]]
 - [[Facebook: Liberty BASIC Programming Language|https://www.facebook.com/groups/674481353031243/]]
+- [[Alyce's Restaurant Community Forrum|http://alyce.proboards.com/]]
 
 Code Examples
 
 - [[Rosetta Code: Liberty BASIC|http://rosettacode.org/wiki/Category:Liberty_BASIC]]
+- [[The Liberated Code Foundry - Rewarmed|http://www.kkb9.com/lcf/]]
+- [[John Fisher's Liberty BASIC Pages|http://www.diga.me.uk/]]
+- [[Liberty BASIC Game Bin|https://gamebin.webs.com/]]
 
 Support Software
 

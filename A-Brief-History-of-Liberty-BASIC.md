@@ -18,7 +18,7 @@
 * Yahoo! Group: lbexp · Liberty BASIC Experienced Users started. Ended, March 2003.
 
 #### October 19, 2001
-* Sams Publishing released the book entitled, ["SAMS Teach Yourself Beginning Programming in 24 Hours"](https://www.amazon.com/exec/obidos/ASIN/0672323079/ref=ase_macmillanusacom/002-0492941-8525657 "SAMS Teach Yourself Beginning Programming in 24 Hours") with the first half dedicated to Liberty BASIC. 
+* Sams Publishing released the book entitled, [SAMS Teach Yourself Beginning Programming in 24 Hours](https://www.amazon.com/exec/obidos/ASIN/0672323079/ref=ase_macmillanusacom/002-0492941-8525657 "SAMS Teach Yourself Beginning Programming in 24 Hours") with the first half dedicated to Liberty BASIC. 
 
 #### Dec 21, 2002
 * Conforums: Liberty BASIC Community Forum started. Ended, April 15, 2018 with the demise of Conforums. March 30, 2018, replaced with Proboards.com: [[Liberty BASIC Community Forum|http://libertybasiccom.proboards.com/]].

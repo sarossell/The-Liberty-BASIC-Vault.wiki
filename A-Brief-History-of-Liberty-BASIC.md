@@ -21,7 +21,7 @@
 * Sams Publishing released the book entitled, ["SAMS Teach Yourself Beginning Programming in 24 Hours"](https://www.amazon.com/exec/obidos/ASIN/0672323079/ref=ase_macmillanusacom/002-0492941-8525657 "SAMS Teach Yourself Beginning Programming in 24 Hours") with the first half dedicated to Liberty BASIC. 
 
 #### Dec 21, 2002
-* Conforums: Liberty BASIC Community Forum started. Ended, April 15, 2018 with the demise of Conforums.
+* Conforums: Liberty BASIC Community Forum started. Ended, April 15, 2018 with the demise of Conforums. March 30, 2018, replaced with Proboards.com: [[Liberty BASIC Community Forum|http://libertybasiccom.proboards.com/]].
 
 #### April 8, 2002
 * Liberty BASIC v3.0 released.
@@ -34,7 +34,7 @@
 * Liberty BASIC v3.01 released.
 
 #### June 7, 2002
-* Liberty BASIC a winner at the Isidor Awards
+* Liberty BASIC a winner at the Isidor Awards.
 
 #### September 18, 2002
 * Liberty BASIC v3.02 released.

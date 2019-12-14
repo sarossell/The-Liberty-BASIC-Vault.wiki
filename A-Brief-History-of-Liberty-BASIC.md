@@ -2,16 +2,15 @@
 - Liberty BASIC v.1.0 released.
 
 #### April 1998
-<ul type="none">  
-<li>The Liberty Basic Newsletter started.</li>
-  <ul type="circle">
-    <li>Yahoo! Group: lbnews · Liberty Basic News & Discussion Group added, July 1, 1998.</li>
-    <li>* e-Mailed Newsletter Ended, September 2003.</li>  
-    <li>Moved to Wikispaces: The Liberty BASIC Programmer's Encyclopedia, April 2006.</li>  
-    <li>The content from THE Liberty BASIC Programmer's Encyclopedia was archived to [[Alyse's Restaurant|http://alycesrestaurant.com/lbpe/index.html]], February 26, 2018 prior to the demise of Wikispaces on July 31, 2018.</li>  
-    <li>Scheduled to be re-wiki-fied at GitHub: The Liberty BASIC Vault, December 2019.</>
-  </ul>
-</ul>  
+* The Liberty Basic Newsletter started.
+<ul type="circle">
+  <li>Yahoo! Group: lbnews · Liberty Basic News & Discussion Group added, July 1, 1998.</li>
+  <li>* e-Mailed Newsletter Ended, September 2003.</li>  
+  <li>Moved to Wikispaces: The Liberty BASIC Programmer's Encyclopedia, April 2006.</li>  
+  <li>The content from THE Liberty BASIC Programmer's Encyclopedia was archived to [[Alyse's Restaurant|http://alycesrestaurant.com/lbpe/index.html]], February 26, 2018 prior to the demise of Wikispaces on July 31, 2018.</li>  
+  <li>Scheduled to be re-wiki-fied at GitHub: The Liberty BASIC Vault, December 2019.</>
+</ul>
+ 
 
 #### June 1, 2001
 - Liberty BASIC v2.02 released, adding support for READ, DATA and RESTORE commands.

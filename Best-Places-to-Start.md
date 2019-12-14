@@ -1,6 +1,12 @@
 Language Reference
 
-Social Forums
+-[[Liberty BASIC v4.0 Help Document|http://www.libertybasicuniversity.com/lb4help/]]
+
+Support Forums
+
+- [[Liberty BASIC Community Forum|http://libertybasiccom.proboards.com/]]
+- [[Discord: #LB5-Chat|https://discordapp.com/channels/624008729737560066/624009090972123136]]
+- [[Facebook: Liberty BASIC Programming Language|https://www.facebook.com/groups/674481353031243/]]
 
 Code Examples
 

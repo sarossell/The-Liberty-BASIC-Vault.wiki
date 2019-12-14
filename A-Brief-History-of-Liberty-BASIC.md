@@ -6,7 +6,7 @@
 <ul>
   <ul type="circle">
     <li>July 1, 1998, added Yahoo! Group: lbnews · Liberty Basic News & Discussion Group.</li>
-    <li>September 2003, e-Mailed Newsletter Ended.</li>  
+    <li>September 2003, stopped e-mailing newsletter.</li>  
     <li>April 2006, content moved to Wikispaces: The Liberty BASIC Programmer's Encyclopedia.</li>  
     <li>February 26, 2018, content from THE Liberty BASIC Programmer's Encyclopedia was archived to [[Alyse's Restaurant|http://alycesrestaurant.com/lbpe/index.html]] prior to the demise of Wikispaces on July 31, 2018.</li>  
     <li>December 14, 2019, Yahoo! Groups stops hosting user created content.

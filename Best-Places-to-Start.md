@@ -4,11 +4,14 @@ Social Forums
 
 Code Examples
 
+- [[Rosetta Code: Liberty BASIC|http://rosettacode.org/wiki/Category:Liberty_BASIC]]
+
 Support Software
 
 - [[Liberty BASIC Workshop|http://alycesrestaurant.com/workshop.htm]]
 - [[LB Booster|http://lbbooster.com/]]
 - [[Liberty BASIC Builder|http://lbbuilder.sourceforge.net/index.html]]
+- [[GNU/Liberty Basic Compiler Collection|https://sourceforge.net/projects/lbpp/]]
 
 Books
 
@@ -17,11 +20,10 @@ Books
 - [[Sams Teach Yourself Beginning Programming in 24 Hours by Greg Perry|https://www.amazon.com/exec/obidos/ASIN/0672323079/ref=ase_macmillanusacom/002-0492941-8525657]]
 - [[APIs for Liberty BASIC by Alyce Watson|http://www.lulu.com/shop/alyce-watson/apis-for-liberty-basic/ebook/product-18586977.html]]
 
-
-
-
 Web Sites
 
 - [[www.libertybasic.com|http://www.libertybasic.com]]
 - [[Wikipedia: Liberty BASIC|https://en.wikipedia.org/wiki/Liberty_BASIC]]
 - [[Liberty BASIC France|http://libertybasic.fr/]]
+- [[Alyce's Restaurant|http://www.alycesrestaurant.com/]]
+- [[Liberty BASIC Newsletter [Archive]|http://libertybasicuniversity.com/lbnews/]]

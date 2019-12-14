@@ -93,6 +93,9 @@
 #### May 31, 2017
 * Liberty BASIC v4.5.1 released.
 
+#### March 30, 2018
+* Official Liberty BASIC support forum moved to Proboards.com: [[Liberty BASIC Community Forum|http://libertybasiccom.proboards.com/]] after the demise of Conforums.com.
+
 #### June 14, 2018
 * [[Liberty BASIC Pro|http://www.libertybasic.com/lbpro.html]] v4.5.1 released
 

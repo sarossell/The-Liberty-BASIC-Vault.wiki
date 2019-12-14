@@ -28,9 +28,25 @@
 * Liberty BASIC v3.0 documentation published online.
 
 #### April 16, 2002
+* Pearson Education announces new Liberty BASIC book in French. The book is a translation into French of Greg Perry's title [[The Absolute Beginner's Guide to Programming|https://www.amazon.com/Absolute-Beginners-Guide-Programming-3rd/dp/0789729059/ref=sr_1_33?qid=1576293997&refinements=p_27%3AGreg+Perry&s=books&sr=1-33&text=Greg+Perry]], which includes examples in QBasic and Liberty BASIC.
 
 #### April 24, 2002
 * Liberty BASIC v3.01 released.
+
+#### June 7, 2002
+* Liberty BASIC a winner at the Isidor Awards
+
+#### September 18, 2002
+* Liberty BASIC v3.02 released.
+
+#### May 26, 2003
+*Liberty BASIC v3.03 released.
+
+#### November 22, 2003
+* Liberty BASIC v4.0 released
+
+#### Dec 27, 2003
+* Wiley published Beginning Programming for Dummies by Wallace Wang which includes Liberty BASIC v4.0.
 
 
 

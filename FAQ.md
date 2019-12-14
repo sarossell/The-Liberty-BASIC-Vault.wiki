@@ -7,5 +7,9 @@
 ### Why Liberty BASIC over some other version of BASIC?
 - Beyond the reasons covered in the previous answer, there's one big reason to choose Liberty BASIC over other forms of BASIC; it's the perfect combination of powerful architecture with approachable language syntax. Liberty BASIC can perform amazing tasks with a command set and structure that is obvious right form the start. You can learn Liberty BASIC practically overnight. But the power it gives you is enormous.
 
-#### Is Liberty BASIC expensive?
-- Not at all. The application can be downloaded for free and is fully functional. It will nag you to register, but after you quickly grasp the language, the cost to purchase a one-time license is very affordable. But, if your budget is seriously constrained, you can always download Liberty BASIC's cousin Just BASIC. It doesn't do all the crazy, heady stuff with DLLs or ... but it's completely free.  
+### Is Liberty BASIC expensive?
+- Not at all. The application can be downloaded for free and is fully functional. It will nag you to register, but after you quickly grasp the language, the cost to purchase a one-time license is very affordable. But, if your budget is seriously constrained, you can always download Liberty BASIC's cousin Just BASIC. It doesn't do all the crazy, heady stuff with DLLs or hardware ports and there no debugger, but it's completely free.
+
+### Where can I go to learn how to use Liberty BASIC or Just BASIC or ask questions?
+- Everything you could possibly need is listed on one page here on the Liberty BASIC Vault called [[Best Places to Start|https://github.com/sarossell/The-Liberty-BASIC-Vault/wiki/Best-Places-to-Start]]. There you'll find a virtual buffet of web links to all of the web sites, support forums, books, videos, and code examples you could possibly ever need.
+

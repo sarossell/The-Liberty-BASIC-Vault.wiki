@@ -60,7 +60,7 @@
 #### June 6, 2005
 * Liberty BASIC v4.02 released.
 
-####July 24, 2005
+#### July 24, 2005
 * Just BASIC v1.01 released.
 
 #### Jan 2, 2006
@@ -79,7 +79,7 @@
 * [[Run BASIC|http://www.runbasic.com/]] Personal Server is released.
 
 #### Dec 7, 2009
-Carl Gundel published [[Beginning Programming with Liberty BASIC|http://www.lulu.com/shop/carl-gundel/beginning-programming-with-liberty-basic/paperback/product-6272251.html]].
+* Carl Gundel published [[Beginning Programming with Liberty BASIC|http://www.lulu.com/shop/carl-gundel/beginning-programming-with-liberty-basic/paperback/product-6272251.html]].
 
 #### July 31, 2010
 * Liberty BASIC v4.04 released.

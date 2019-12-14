@@ -10,4 +10,4 @@ In an effort to serve as a single, central repository of information, this Vault
 
 It also serves as a continuing effort to document new releases and updates of the language and IDE, as well as produce new, and hopefully engaging, informational materials.
 
-In Short, The Liberty BASIC Vault hopes to be *the* go-to place for additional information on Liberty BASIC to supplement the product web site at [libertybasic.com](http://www.libertybasic.com)
+In Short, The Liberty BASIC Vault hopes to be *the* go-to place for additional information on Liberty BASIC to supplement the product web site at [libertybasic.com](http://www.libertybasic.com) with an extensive wiki containing up-to-date links, language reference information,and detailed programming articles as well as a large repository of code examples and support files.

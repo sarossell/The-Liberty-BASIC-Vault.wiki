@@ -9,7 +9,7 @@
     <li>September 2003, stopped e-mailing newsletter.</li>  
     <li>April 2006, content moved to Wikispaces: The Liberty BASIC Programmer's Encyclopedia.</li>  
     <li>February 26, 2018, content from THE Liberty BASIC Programmer's Encyclopedia was archived to [[Alyse's Restaurant|http://alycesrestaurant.com/lbpe/index.html]] prior to the demise of Wikispaces on July 31, 2018.</li>  
-    <li>December 2019, Content scheduled to begin re-wiki-fication at GitHub: [[The Liberty BASIC Vault|https://github.com/sarossell/https://github.com/sarossell/The-Liberty-BASIC-Vault/wiki/Programmer's-Encyclopedia-%5BArchive%5D]].<li/>
+    <li>December 2019, Content scheduled to begin re-wiki-fication at GitHub: [[The Liberty BASIC Vault|https://github.com/sarossell/The-Liberty-BASIC-Vault/wiki/Programmer's-Encyclopedia-%5BArchive%5D]].<li/>
   </ul>
 </ul>
 

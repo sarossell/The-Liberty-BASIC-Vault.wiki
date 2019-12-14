@@ -38,3 +38,10 @@ Web Sites
 - [[Liberty BASIC France|http://libertybasic.fr/]]
 - [[Alyce's Restaurant|http://www.alycesrestaurant.com/]]
 - [[Liberty BASIC Newsletter [Archive]|http://libertybasicuniversity.com/lbnews/]]
+
+Videos
+
+- [[Modernizing Old Style BASIC Code to Liberty BASIC|https://www.youtube.com/watch?v=lJnIoHuDbic]
+- [[Liberty BASIC Essentials #2 - Displaying information with PRINT|https://www.youtube.com/watch?v=97RFNInMFO4]]
+- [[Liberty BASIC Essentials #3 - HUGE numbers|https://www.youtube.com/watch?v=S3S3Hbp0_AQ]]
+- [[Liberty BASIC Essentials #4 - Reading CSV files into your programs|https://www.youtube.com/watch?v=VDpK3Nh4Sik]]

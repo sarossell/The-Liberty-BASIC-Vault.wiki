@@ -1,3 +1,7 @@
+Shoptalk Systems have designed three separate products based on the BASIC programming language; Liberty BASIC, Just BASIC and Run BASIC. All three use the same language syntax with some imposed differences and limitations based on each the purpose of each product.
+
+Liberty BASIC (and it's Pro version) is the flagship product with the most commands and functionality. It can be downloaded for free and used to it's fullest but does require paid registration to disable a registration nag dialog. Just BASIC has a intentionally slightly reduced command set but is freeware. Run BASIC is a paid product that is a self-contained web server which is programmable in BASIC.
+
 Language Reference
 
 - [[Liberty BASIC v4.0 Help Document|http://www.libertybasicuniversity.com/lb4help/]]

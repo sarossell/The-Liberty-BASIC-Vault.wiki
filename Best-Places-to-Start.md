@@ -8,6 +8,7 @@ Support Forums
 - [[Discord: #LB5-Chat|https://discordapp.com/channels/624008729737560066/624009090972123136]]
 - [[Facebook: Liberty BASIC Programming Language|https://www.facebook.com/groups/674481353031243/]]
 - [[Alyce's Restaurant Community Forrum|http://alyce.proboards.com/]]
+- [[Run BASIC Forum|http://runbasic.proboards.com/]]
 
 Code Examples
 
@@ -16,6 +17,7 @@ Code Examples
 - [[John Fisher's Liberty BASIC Pages|http://www.diga.me.uk/]]
 - [[Bay Six Software|https://www.b6sw.com/]]
 - [[Liberty BASIC Game Bin|https://gamebin.webs.com/]]
+- [[Just BASIC File Archives|http://www.jbfilesarchive.com/phpBB3/index.php?sid=7f5732616e5d0351e720b5be39e4ab6b]]
 
 Support Software
 
@@ -34,6 +36,7 @@ Books
 Web Sites
 
 - [[Shoptalk Systems (Home of Liberty BASIC, Just BASIC and Run BASIC)|http://www.libertybasic.com]]
+- [[Just BASIC|https://www.justbasic.com/index.html]]
 - [[Wikipedia: Liberty BASIC|https://en.wikipedia.org/wiki/Liberty_BASIC]]
 - [[Liberty BASIC France|http://libertybasic.fr/]]
 - [[Alyce's Restaurant|http://www.alycesrestaurant.com/]]

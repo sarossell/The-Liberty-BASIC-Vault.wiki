@@ -32,7 +32,7 @@ Books
 
 Web Sites
 
-- [[www.libertybasic.com|http://www.libertybasic.com]]
+- [[Shoptalk Systems (Home of Liberty BASIC, Just BASIC and Run BASIC)|http://www.libertybasic.com]]
 - [[Wikipedia: Liberty BASIC|https://en.wikipedia.org/wiki/Liberty_BASIC]]
 - [[Liberty BASIC France|http://libertybasic.fr/]]
 - [[Alyce's Restaurant|http://www.alycesrestaurant.com/]]

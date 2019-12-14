@@ -23,8 +23,14 @@
 #### Dec 21, 2002
 * Conforums: Liberty BASIC Community Forum started. Ended, April 15, 2018 with the demise of Conforums.
 
+#### April 8, 2002
+* Liberty BASIC v3.0 released.
+* Liberty BASIC v3.0 documentation published online.
 
+#### April 16, 2002
 
+#### April 24, 2002
+* Liberty BASIC v3.01 released.
 
 
 

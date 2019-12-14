@@ -98,3 +98,15 @@
 
 #### Jun 16, 2018
 * Just BASIC v2.0 released.
+
+#### February 22, 2019
+* Liberty BASIC v5.0a build 347 released for alpha testing.
+
+#### March 13, 2019
+* Liberty BASIC v5.0a build 348 released for alpha testing.
+
+#### April 12, 2019
+* Liberty BASIC v5.0a build 349 released for alpha testing.
+
+#### August 10, 2019
+* Liberty BASIC v5.0a build 350 released for alpha testing.
